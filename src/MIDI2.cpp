@@ -1,5 +1,5 @@
 
-/** $VER: MIDI2.cpp (2026.05.17) **/
+/** $VER: MIDI2.cpp (2026.05.19) **/
 
 #include "pch.h"
 
@@ -21,7 +21,7 @@ ump_t::ump_t(const uint8_t * data, size_t size) noexcept
 /// <summary>
 /// Gets the packet size (in bytes) for the specified message type.
 /// </summary>
-size_t ump_t::GetPacketSize(MessageType mt) noexcept
+constexpr size_t ump_t::GetPacketSize(MessageType mt) noexcept
 {
     const uint8_t Sizes[16] = { 4, 4, 4, 8, 8, 16, 0, 0, 0, 0, 0, 0, 0, 16, 0, 16 };
 
